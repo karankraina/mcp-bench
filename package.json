@@ -1,0 +1,34 @@
+{
+  "name": "mcp-bench",
+  "version": "0.0.2",
+  "description": "Studio for running and debugging MCP servers",
+  "main": "lib/index.js",
+  "bin": {
+    "mcp-bench": "./bin/cli.js"
+  },
+  "scripts": {
+    "build:client": "vite build",
+    "prepare": "vite build",
+    "dev:client": "vite",
+    "start": "node bin/cli.js",
+    "dev": "node bin/cli.js"
+  },
+  "keywords": [
+    "mcp",
+    "bench",
+    "tools"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "express-under-pressure": "^0.4.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "vite": "^5.1.0"
+  }
+}

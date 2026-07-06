@@ -1,0 +1,6 @@
+lib/client/
+vite.config.js
+.gitignore
+project-requirements.md
+*.log
+.DS_Store
