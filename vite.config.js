@@ -7,7 +7,13 @@ export default defineConfig({
   root: path.resolve(__dirname, 'lib/client'),
   build: {
     outDir: path.resolve(__dirname, 'dist'),
-    emptyOutDir: true
+    emptyOutDir: true,
+    rollupOptions: {
+      input: {
+        main: path.resolve(__dirname, 'lib/client/index.html'),
+        sandbox: path.resolve(__dirname, 'lib/client/sandbox.html')
+      }
+    }
   },
   server: {
     proxy: {
